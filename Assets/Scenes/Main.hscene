@@ -1,0 +1,400 @@
+Scene: Main
+Entities:
+  - Entity: 1345830716086371013
+    TagComponent:
+      Tag: Spike
+    Parent: 14113937565891963221
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -13, -28]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 2155562846659608066
+    TagComponent:
+      Tag: Scene Controller
+    Parent: 2787698589245033474
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 1.57079637, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 229915643
+      ScriptName: BallsAdventure.SceneController
+      Fields:
+        - ID: 617717760
+          Name: TargetScene
+          Type: Scene
+          Value: 15649849386015665981
+        - ID: 2017203430
+          Name: Spikes
+          Type: Entity
+          Value:
+            - 3727756466366285301
+            - 1345830716086371013
+            - 2410134857601105628
+            - 6587585359255389515
+            - 14490392662984788987
+        - ID: 1612362320
+          Name: Player
+          Type: Entity
+          Value: 5656985832769070160
+    TextComponent:
+      TextString: ""
+      FontHandle: 0
+      Color: [1, 1, 1, 1]
+      LineSpacing: 0
+      Kerning: 0
+      MaxWidth: 10
+      ScreenSpace: false
+      DropShadow: false
+      ShadowDistance: 0
+      ShadowColor: [0, 0, 0, 1]
+  - Entity: 2410134857601105628
+    TagComponent:
+      Tag: Spike
+    Parent: 14113937565891963221
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -18, -39]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 2787698589245033474
+    TagComponent:
+      Tag: TrainingField
+    Parent: 0
+    Children:
+      - Handle: 2155562846659608066
+      - Handle: 7454288409506772500
+      - Handle: 7559573925891132737
+      - Handle: 14113937565891963221
+      - Handle: 5656985832769070160
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+  - Entity: 3727756466366285301
+    TagComponent:
+      Tag: Spike
+    Parent: 14113937565891963221
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -7, -15]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 3734693832174649280
+    TagComponent:
+      Tag: Camera
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [15, 19, -16]
+      Rotation: [-0.436332315, 1.57079637, 0]
+      Scale: [1, 1, 0.99999994]
+    ScriptComponent:
+      ScriptID: 2657938904
+      ScriptName: BallsAdventure.CameraController
+      Fields:
+        - ID: 2945878449
+          Name: Player
+          Type: Entity
+          Value: 5656985832769070160
+    CameraComponent:
+      Camera:
+        ProjectionType: 0
+        PerspectiveFOV: 45
+        PerspectiveNear: 0.100000001
+        PerspectiveFar: 1000
+        OrthographicSize: 10
+        OrthographicNear: -1
+        OrthographicFar: 1
+      Primary: true
+  - Entity: 5656985832769070160
+    TagComponent:
+      Tag: Player
+    Parent: 2787698589245033474
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 2.5, -8]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 2587543648
+      ScriptName: BallsAdventure.BallsAgent
+      Fields:
+        - ID: 3468349599
+          Name: Spikes
+          Type: Entity
+          Value:
+            - 3727756466366285301
+            - 1345830716086371013
+            - 2410134857601105628
+            - 6587585359255389515
+            - 14490392662984788987
+    StaticMeshComponent:
+      AssetID: 10191779085831671695
+      MaterialTable:
+        0: 2484267522383856090
+      Visible: true
+    PointLightComponent:
+      Radiance: [0.937254906, 0.568627477, 0.149019614]
+      Intensity: 2.4000001
+      CastShadows: true
+      SoftShadows: true
+      MinRadius: 1
+      Radius: 3
+      LightSize: 0.5
+      Falloff: 0.524999976
+    AgentComponent:
+      BehaviorMode: 1
+      ObservationSize: 5
+      MaxSteps: 3000
+      ONNXModel: 0
+      ONNXModelPath: D:\dev\HazelGame\BallsAdventure\Assets\Models\hazel_agent.onnx
+      ActionBranchSizes:
+        - 2
+      ContinuousActionSize: 0
+      ActionPeriod: 1
+      ActionRepeat: true
+    RigidBodyComponent:
+      BodyType: 1
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 1
+    SphereColliderComponent:
+      Radius: 0.5
+      Offset: [0, 0, 0]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 6587585359255389515
+    TagComponent:
+      Tag: Spike
+    Parent: 14113937565891963221
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -22, -47]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 7454288409506772500
+    TagComponent:
+      Tag: Sky Light
+    Parent: 2787698589245033474
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    SkyLightComponent:
+      EnvironmentMap: 0
+      Intensity: 0.289999992
+      Lod: 0
+      DynamicSky: true
+      TurbidityAzimuthInclination: [2, 0, 0]
+  - Entity: 7559573925891132737
+    TagComponent:
+      Tag: Ground
+    Parent: 2787698589245033474
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -6, 0]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 10, 19999.998]
+    StaticMeshComponent:
+      AssetID: 15213335526805576050
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 14113937565891963221
+    TagComponent:
+      Tag: Spikes
+    Parent: 2787698589245033474
+    Children:
+      - Handle: 3727756466366285301
+      - Handle: 1345830716086371013
+      - Handle: 2410134857601105628
+      - Handle: 6587585359255389515
+      - Handle: 14490392662984788987
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+  - Entity: 14490392662984788987
+    TagComponent:
+      Tag: Spike
+    Parent: 14113937565891963221
+    Children:
+      []
+    TransformComponent:
+      Position: [0, -27, -58]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+SceneAudio:
+  MasterReverb:
+    Pre-delay: 44
+    Room size: 0.49999994
+    Damping: 0.5
+    Width: 1

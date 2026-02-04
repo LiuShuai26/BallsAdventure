@@ -1,0 +1,70 @@
+Assets:
+  - Handle: 71613447313835342
+    FilePath: Materials/New Mesh Collider.hmc
+    Type: MeshCollider
+  - Handle: 104426454519491690
+    FilePath: Meshes/Source/Default/Cylinder.gltf
+    Type: MeshSource
+  - Handle: 670032192230866183
+    FilePath: Scripts/Source/PlayerController.cs
+    Type: ScriptFile
+  - Handle: 1732830887087060026
+    FilePath: Prefabs/TrainingField.hprefab
+    Type: Prefab
+  - Handle: 2277543507524266616
+    FilePath: Meshes/Source/Default/Octahedron.glb
+    Type: MeshSource
+  - Handle: 2484267522383856090
+    FilePath: Materials/Player.hmaterial
+    Type: Material
+  - Handle: 6177896839336285274
+    FilePath: Meshes/Source/Default/Torus.gltf
+    Type: MeshSource
+  - Handle: 6523803418277038616
+    FilePath: Meshes/Default/Cone.hsmesh
+    Type: StaticMesh
+  - Handle: 8142449288160103655
+    FilePath: Scripts/Source/CameraController.cs
+    Type: ScriptFile
+  - Handle: 8490681020689730170
+    FilePath: Scenes/Game.hscene
+    Type: Scene
+  - Handle: 9284783048666471473
+    FilePath: Meshes/Source/Default/Plane.gltf
+    Type: MeshSource
+  - Handle: 10191779085831671695
+    FilePath: Meshes/Default/Sphere.hsmesh
+    Type: StaticMesh
+  - Handle: 10323826188910913596
+    FilePath: Meshes/Source/Default/Cube.gltf
+    Type: MeshSource
+  - Handle: 10326632352668300939
+    FilePath: Scripts/Source/SceneController .cs
+    Type: ScriptFile
+  - Handle: 10762387950765918414
+    FilePath: Scripts/Intermediates/Debug/BallsAdventure.AssemblyInfo.cs
+    Type: ScriptFile
+  - Handle: 11334170318815157523
+    FilePath: Scripts/Intermediates/Debug/.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+    Type: ScriptFile
+  - Handle: 12066428953816128043
+    FilePath: Meshes/Source/Default/Capsule.gltf
+    Type: MeshSource
+  - Handle: 12224509663683891948
+    FilePath: Meshes/Source/Default/Cone.gltf
+    Type: MeshSource
+  - Handle: 15213335526805576050
+    FilePath: Meshes/Default/Cube.hsmesh
+    Type: StaticMesh
+  - Handle: 15629998023457176477
+    FilePath: Meshes/Source/Default/Sphere.gltf
+    Type: MeshSource
+  - Handle: 15649849386015665981
+    FilePath: Scenes/Main.hscene
+    Type: Scene
+  - Handle: 17923769334814148268
+    FilePath: Materials/Ground.hmaterial
+    Type: Material
+  - Handle: 17951820413449857595
+    FilePath: Scripts/Source/BallsAgent.cs
+    Type: ScriptFile

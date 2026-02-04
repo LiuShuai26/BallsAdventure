@@ -1,0 +1,297 @@
+Prefab:
+  - Entity: 15203259182949066083
+    TagComponent:
+      Tag: Player
+    Parent: 8929503886402703307
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 15203259182949066083
+    TransformComponent:
+      Position: [0, 2.5, -8]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 2587543648
+      ScriptName: BallsAdventure.BallsAgent
+      Fields:
+        - ID: 3468349599
+          Name: Spikes
+          Type: Entity
+          Value:
+            - 3727756466366285301
+            - 1345830716086371013
+            - 2410134857601105628
+            - 6587585359255389515
+            - 14490392662984788987
+    StaticMeshComponent:
+      AssetID: 10191779085831671695
+      MaterialTable:
+        0: 2484267522383856090
+      Visible: true
+    PointLightComponent:
+      Radiance: [0.937254906, 0.568627477, 0.149019614]
+      Intensity: 2.4000001
+      CastShadows: true
+      SoftShadows: true
+      MinRadius: 1
+      Radius: 3
+      LightSize: 0.5
+      Falloff: 0.524999976
+    RigidBodyComponent:
+      BodyType: 1
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 1
+    SphereColliderComponent:
+      Radius: 0.5
+      Offset: [0, 0, 0]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 17789057312325226719
+    TagComponent:
+      Tag: Spike
+    Parent: 207386402676712424
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 17789057312325226719
+    TransformComponent:
+      Position: [0, -27, -58]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 12884724433394555074
+    TagComponent:
+      Tag: Spike
+    Parent: 207386402676712424
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 12884724433394555074
+    TransformComponent:
+      Position: [0, -22, -47]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 5956134982367618258
+    TagComponent:
+      Tag: Spike
+    Parent: 207386402676712424
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 5956134982367618258
+    TransformComponent:
+      Position: [0, -18, -39]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 12274746780185006640
+    TagComponent:
+      Tag: Spike
+    Parent: 207386402676712424
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 12274746780185006640
+    TransformComponent:
+      Position: [0, -13, -28]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 7510835247459782045
+    TagComponent:
+      Tag: Spike
+    Parent: 207386402676712424
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 7510835247459782045
+    TransformComponent:
+      Position: [0, -7, -15]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 0.99999994, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 6523803418277038616
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 207386402676712424
+    TagComponent:
+      Tag: Spikes
+    Parent: 8929503886402703307
+    Children:
+      - Handle: 7510835247459782045
+      - Handle: 12274746780185006640
+      - Handle: 5956134982367618258
+      - Handle: 12884724433394555074
+      - Handle: 17789057312325226719
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 207386402676712424
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+  - Entity: 11966388578772141439
+    TagComponent:
+      Tag: Ground
+    Parent: 8929503886402703307
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 11966388578772141439
+    TransformComponent:
+      Position: [0, -6, 0]
+      Rotation: [-0.436332315, 0, 0]
+      Scale: [1, 10, 19999.998]
+    StaticMeshComponent:
+      AssetID: 15213335526805576050
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 0
+      LayerID: 0
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 14946212628599938630
+    TagComponent:
+      Tag: Sky Light
+    Parent: 8929503886402703307
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 14946212628599938630
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    SkyLightComponent:
+      EnvironmentMap: 0
+      Intensity: 0.289999992
+      Lod: 0
+      DynamicSky: true
+      TurbidityAzimuthInclination: [2, 0, 0]
+  - Entity: 2346149162107669391
+    TagComponent:
+      Tag: Scene Controller
+    Parent: 8929503886402703307
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 2346149162107669391
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 229915643
+      ScriptName: BallsAdventure.SceneController
+      Fields:
+        - ID: 617717760
+          Name: TargetScene
+          Type: Scene
+          Value: 15649849386015665981
+        - ID: 2017203430
+          Name: Spikes
+          Type: Entity
+          Value:
+            - 3727756466366285301
+            - 1345830716086371013
+            - 2410134857601105628
+            - 6587585359255389515
+            - 14490392662984788987
+  - Entity: 8929503886402703307
+    TagComponent:
+      Tag: TrainingField
+    Parent: 0
+    Children:
+      - Handle: 2346149162107669391
+      - Handle: 14946212628599938630
+      - Handle: 11966388578772141439
+      - Handle: 207386402676712424
+      - Handle: 15203259182949066083
+    PrefabComponent:
+      Prefab: 1732830887087060026
+      Entity: 8929503886402703307
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
